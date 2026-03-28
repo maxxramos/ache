@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ache Estética — Montevideo, Uruguay</title>
+    <meta name="description" content="Ache Estética. Depilación definitiva, mesoterapia capilar, cosmetología integral y maquillaje profesional en Montevideo. Tu transformación comienza con un plan hecho a tu medida.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <img src="img/logo.png" alt="Ache Estética Logo">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="hero" id="inicio">
+        <div class="hero-content reveal">
+            <h1>Ache <span>estética</span></h1>
+            <p class="hero-slogan">Tu transformación comienza con una consulta y un plan hecho a tu medida.</p>
+            <a href="https://ache.skedu.com/" target="_blank" rel="noopener noreferrer" class="btn-primary">Reservá tu turno</a>
+        </div>
+        <div class="hero-image reveal">
+            <img src="img/home2.png" alt="Ache Estética">
+        </div>
+    </section>
+
+    <!-- ======================== SERVICIOS ======================== -->
+    <section class="section section-alt" id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Nuestros Servicios</h2>
+                <p>Cada tratamiento diseñado para potenciar tu belleza</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card reveal" data-service="depilacion">
+                    <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Depilación Definitiva</h3>
+                    <p class="service-short">Tecnología avanzada para resultados permanentes. Decile adiós al vello no deseado para siempre.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="mesoterapia">
+                    <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h3>Mesoterapia Capilar</h3>
+                    <p class="service-short">Tratamiento intensivo que nutre el cuero cabelludo, fortalece el cabello y estimula su crecimiento.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="cosmetologia">
+                    <div class="service-icon"><i class="fa-solid fa-spa"></i></div>
+                    <h3>Cosmetología Integral</h3>
+                    <p class="service-short">Tratamientos faciales personalizados que nutren, revitalizan y transforman tu piel desde adentro.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="maquillaje">
+                    <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>Maquillaje Profesional</h3>
+                    <p class="service-short">Looks personalizados para cada ocasión. Desde social hasta novias, realzamos tu belleza natural.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== MODAL SERVICIOS ======================== -->
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-icon" id="modalIcon"></div>
+                <h3 id="modalTitle"></h3>
+                <div id="modalDesc"></div>
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn-primary" id="modalCTA" target="_blank" rel="noopener noreferrer">Reservar</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== NOSOTROS ======================== -->
+    <section class="section" id="nosotros">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Nosotros</h2>
+                <p>Pasión, profesionalismo y cuidado en cada sesión</p>
+            </div>
+            <div class="about-content reveal">
+                <div class="about-image">
+                    <img src="img/lu.png" alt="Lucía López — Ache Estética">
+                </div>
+                <div class="about-info">
+                    <h3 class="about-name">Lucía López</h3>
+                    <p class="about-bio">
+                        Soy Lucía López, y Ache es mi manera de compartir lo que amo: cuidar, acompañar y potenciar tu belleza. Bienvenidos. 💛
+                    </p>
+                    <p class="about-bio about-bio--second">
+                        En Ache, tu centro estético de confianza, ofrecemos limpiezas faciales, tratamientos para el acné, depilación definitiva y microterapia capilar.
+                    </p>
+                    <p class="about-bio about-bio--second">
+                        Utilizamos tecnología avanzada para brindarte resultados reales. ¡Descubrí tu mejor versión con nosotros!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CONTACTO ======================== -->
+    <section class="section section-alt" id="contacto">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Contacto</h2>
+                <p>Estamos en Montevideo, esperándote</p>
+            </div>
+
+            <div class="contact-grid reveal">
+
+                <a href="tel:091992065" class="contact-card phone">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Llamadas</span>
+                        <span class="contact-value">091 992 065</span>
+                    </div>
+                    <span class="contact-btn">Llamar</span>
+                </a>
+
+                <a href="https://wa.me/59891992065" target="_blank" rel="noopener noreferrer" class="contact-card whatsapp">
+                    <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">WhatsApp</span>
+                        <span class="contact-value">091 992 065</span>
+                    </div>
+                    <span class="contact-btn">Escribir</span>
+                </a>
+
+                <a href="https://www.instagram.com/ache.estetica/" target="_blank" rel="noopener noreferrer" class="contact-card instagram">
+                    <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Instagram</span>
+                        <span class="contact-value">@ache.estetica</span>
+                    </div>
+                    <span class="contact-btn">Seguir</span>
+                </a>
+
+                <a href="https://ache.skedu.com/" target="_blank" rel="noopener noreferrer" class="contact-card agenda">
+                    <div class="contact-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Agenda Web</span>
+                        <span class="contact-value">ache.skedu.com</span>
+                    </div>
+                    <span class="contact-btn">Agendar</span>
+                </a>
+
+                <div class="contact-card address">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Dirección</span>
+                        <span class="contact-value">José Germán Araújo 1293<br>11100, Montevideo</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- HORARIOS -->
+            <div class="schedule-bar reveal">
+                <div class="schedule-bar-title">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Horarios de atención</span>
+                </div>
+                <div class="schedule-days">
+                    <div class="schedule-day">
+                        <span class="sday-name">Lunes</span>
+                        <span class="sday-hours">10:00 — 20:00</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Martes</span>
+                        <span class="sday-hours">10:00 — 20:00</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Miércoles</span>
+                        <span class="sday-hours">10:00 — 20:00</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Jueves</span>
+                        <span class="sday-hours">10:00 — 20:00</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Viernes</span>
+                        <span class="sday-hours">10:00 — 20:00</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Sábado</span>
+                        <span class="sday-hours">10:00 — 18:00</span>
+                    </div>
+                    <div class="schedule-day schedule-day--closed">
+                        <span class="sday-name">Domingo</span>
+                        <span class="sday-hours">Cerrado</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAPA -->
+            <div class="map-wrap reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.0!2d-56.1981261!3d-34.9075528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959f8177aebdd5ab%3A0x8713621eca077c4f!2sAche%20est%C3%A9tica!5e0!3m2!1ses!2suy!4v1710000000000"
+                    width="100%"
+                    height="380"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación de Ache Estética en Google Maps">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="img/logo.png" alt="Ache Estética Logo" class="footer-logo">
+                <span class="footer-name">Ache Estética</span>
+                <span class="footer-slogan">Tu transformación comienza con una consulta y un plan hecho a tu medida.</span>
+            </div>
+            <nav class="footer-nav" aria-label="Navegación del footer">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Ache Estética. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ======================== WHATSAPP FAB ======================== -->
+    <a href="https://wa.me/59891992065" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
